@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stay up to date · The Self-Driving Mind</title>
+<meta name="description" content="Subscribe for new essays on the mind, grace and technology from Sundar Rajan, and read The Lost Passport free: the opening story of Chapter One of The Self-Driving Mind.">
+<link rel="canonical" href="https://theselfdrivingmind.com/stay/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theselfdrivingmind.com/stay/">
+<meta property="og:title" content="A holiday gift: the opening story of The Self-Driving Mind, free">
+<meta property="og:description" content="The Lost Passport: Tokyo, sixty minutes, and the question that started the book. Subscribe and read it now.">
+<meta property="og:image" content="https://theselfdrivingmind.com/stay/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://theselfdrivingmind.com/stay/og.jpg">
+<style>
+  :root {
+    --navy: #071233; --navy-2: #0d1d52; --ink: #0b1430; --paper: #eef1f7;
+    --gold: #f3c14b; --gold-2: #c98a12; --text: #1c2440; --muted: #5a6382; --line: #cfd6e6;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: var(--text); background: var(--paper); }
+  a { color: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+
+  header { background: var(--navy); color: #fff; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 20px; }
+  .brand { font-family: Georgia, "Times New Roman", serif; font-size: 21px; letter-spacing: .06em; text-decoration: none; white-space: nowrap; }
+  .brand b { color: var(--gold); font-weight: 400; }
+  nav { display: flex; gap: 22px; font-size: 14.5px; }
+  nav a { text-decoration: none; opacity: .85; }
+  nav a:hover { opacity: 1; color: var(--gold); }
+
+  .hero { padding: 64px 0 72px; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .art { position: relative; margin: 0 0 40px; }
+  .art .photo { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%; border-radius: 14px; box-shadow: 0 24px 60px rgba(7,18,51,.35); background: var(--navy); }
+  .art .gift { position: absolute; right: -28px; bottom: -40px; width: 42%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; border: 4px solid #fff; box-shadow: 0 18px 40px rgba(7,18,51,.45); }
+  .art figcaption { position: absolute; left: 16px; bottom: 16px; max-width: 52%; padding: 10px 14px; border-radius: 10px; background: rgba(7,18,51,.82); backdrop-filter: blur(4px); color: #c9d4f5; font-size: 13px; line-height: 1.35; letter-spacing: .03em; }
+  .art figcaption b { display: block; color: #fff; font-family: Georgia, serif; font-weight: 400; font-size: 20px; letter-spacing: .02em; }
+
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 46px; line-height: 1.1; margin: 0 0 14px; color: var(--ink); }
+  .kicker { font-size: 13px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-2); margin: 0 0 14px; }
+  .lede { font-size: 18px; line-height: 1.6; color: var(--muted); margin: 0 0 22px; }
+  .lede em { color: var(--text); }
+  .gets { list-style: none; padding: 0; margin: 0 0 26px; display: grid; gap: 10px; }
+  .gets li { display: flex; gap: 12px; align-items: flex-start; font-size: 15.5px; line-height: 1.5; }
+  .gets li::before { content: ""; flex: 0 0 9px; height: 9px; margin-top: 7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px rgba(243,193,75,.25); }
+
+  form { display: grid; gap: 12px; }
+  label.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  input[type=email] { width: 100%; font: inherit; font-size: 16px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--text); }
+  input[type=email]:focus { outline: 3px solid rgba(243,193,75,.55); border-color: var(--gold-2); }
+  button, .btn { font: inherit; font-weight: 600; font-size: 16px; padding: 14px 18px; border: 0; border-radius: 8px; cursor: pointer; background: var(--navy); color: #fff; text-decoration: none; display: inline-flex; justify-content: center; align-items: center; gap: 8px; }
+  button:hover, .btn:hover { background: var(--navy-2); }
+  .btn.gold { background: var(--gold); color: var(--ink); }
+  .btn.gold:hover { background: #ffd36b; }
+  .fine { font-size: 13px; color: var(--muted); margin: 4px 0 0; line-height: 1.5; }
+  .err { color: #b3261e; font-size: 14px; min-height: 1em; margin: 0; }
+
+  /* after sign-up */
+  .thanks { display: none; }
+  .done .signup { display: none; }
+  .done .thanks { display: block; }
+  .thanks .box { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 22px 22px 24px; }
+  .thanks h2 { font-family: Georgia, serif; font-weight: 400; font-size: 28px; margin: 0 0 8px; color: var(--ink); }
+  .thanks p { margin: 0 0 16px; line-height: 1.6; color: var(--muted); }
+
+  /* more for the weekend */
+  .more { background: var(--navy); color: #fff; padding: 64px 0 70px; }
+  .more h2 { font-family: Georgia, serif; font-weight: 400; font-size: 34px; margin: 0 0 6px; }
+  .more .sub { color: #aebbe6; margin: 0 0 30px; font-size: 16.5px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card { background: linear-gradient(180deg, #13246a, #0c1a4e); border: 1px solid rgba(255,255,255,.1); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px; text-decoration: none; transition: transform .15s, border-color .15s; }
+  .card:hover { transform: translateY(-3px); border-color: rgba(243,193,75,.6); }
+  .card .tag { font-size: 11.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+  .card h3 { margin: 0; font-family: Georgia, serif; font-weight: 400; font-size: 22px; }
+  .card p { margin: 0; color: #c3cdf0; font-size: 15px; line-height: 1.55; flex: 1; }
+  .card .go { color: var(--gold); font-weight: 600; font-size: 15px; }
+  .allgames { margin-top: 22px; font-size: 15px; color: #aebbe6; }
+  .allgames a { color: var(--gold); }
+
+  .preorder { padding: 56px 0; }
+  .preorder .wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; }
+  .preorder h2 { font-family: Georgia, serif; font-weight: 400; font-size: 30px; margin: 0 0 10px; color: var(--ink); }
+  .preorder p { margin: 0; color: var(--muted); line-height: 1.6; font-size: 16.5px; }
+  .preorder .ctas { display: grid; gap: 10px; }
+  .preorder .alt { font-size: 14.5px; color: var(--muted); text-align: center; }
+
+  footer { background: var(--navy); color: #c3cdf0; padding: 34px 0; font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; justify-content: space-between; }
+  footer nav { gap: 18px; }
+
+  @media (max-width: 860px) {
+    .hero { padding: 36px 0 48px; }
+    .hero .wrap, .preorder .wrap { grid-template-columns: 1fr; gap: 30px; }
+    .art { max-width: 460px; margin-right: 22px; }
+    .art .gift { right: -18px; bottom: -30px; width: 38%; }
+    h1 { font-size: 36px; }
+    .cards { grid-template-columns: 1fr; }
+    header nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="https://theselfdrivingmind.com/">THE SELF-DRIVING <b>MIND</b></a>
+    <nav aria-label="Site">
+      <a href="https://theselfdrivingmind.com/book/">Book</a>
+      <a href="https://theselfdrivingmind.com/story.html">The Story</a>
+      <a href="https://theselfdrivingmind.com/games.html">Free games</a>
+      <a href="https://selfdrivingmind.substack.com/">The Current</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <figure class="art">
+        <img class="photo" src="author.webp" alt="Sundar Rajan, author of The Self-Driving Mind" width="1472" height="1408">
+        <img class="gift" src="gift-book.jpg" alt="The Self-Driving Mind, wrapped with a red ribbon and bow" width="1000" height="1000">
+        <figcaption><b>Sundar Rajan</b>Author, The Self-Driving Mind</figcaption>
+      </figure>
+
+      <div id="panel">
+        <p class="kicker">A holiday gift from me to you</p>
+        <h1>Stay up to date</h1>
+        <p class="lede">Leave your email and read <em>The Lost Passport</em>, the opening story of Chapter One of <em>The Self-Driving Mind</em>. Tokyo, one bag of souvenirs, sixty minutes to reach the U.S. Embassy, and the question that started the whole book.</p>
+        <ul class="gets">
+          <li>The opening story of Chapter One, the moment you sign up</li>
+          <li>New essays on the mind, grace and technology, by email</li>
+          <li>First word on launch news, events and reader bonuses before the March 9, 2027 release</li>
+        </ul>
+
+        <div class="signup">
+          <!-- Posts straight to Substack's own free-subscribe endpoint, in a new tab.
+               Substack then sends its confirmation email. Nothing is stored on this site. -->
+          <form id="sub" action="https://selfdrivingmind.substack.com/api/v1/free?nojs=true" method="post" target="_blank" novalidate>
+            <label class="sr" for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="Email address *" required>
+            <input type="hidden" name="first_url" value="https://theselfdrivingmind.com/stay/">
+            <input type="hidden" name="first_referrer" value="">
+            <input type="hidden" name="source" value="stay-page">
+            <p class="err" id="err" role="alert"></p>
+            <button type="submit">Sign up and read the opening story</button>
+          </form>
+          <p class="fine">Free. Delivered by Substack (<a href="https://selfdrivingmind.substack.com/">The Current</a>). Unsubscribe anytime with one click.</p>
+        </div>
+
+        <div class="thanks" aria-live="polite">
+          <div class="box">
+            <h2>Thank you. Your gift is ready.</h2>
+            <p>Substack opened in a new tab: check your inbox for the confirmation email so new essays reach you. The opening story of Chapter One is yours right now.</p>
+            <a class="btn gold" href="chapter-1.html">Read the opening story: The Lost Passport →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="more" aria-labelledby="more-h">
+    <div class="wrap">
+      <h2 id="more-h">Something for the weekend</h2>
+      <p class="sub">Free for everyone, no email needed. Bring the family; they play right in the browser.</p>
+      <div class="cards">
+        <a class="card" href="https://pmbingo.theselfdrivingmind.com/?deck=christmas" target="_blank" rel="noopener">
+          <span class="tag">Holiday bingo · solo or hosted</span>
+          <h3>Christmas Bingo</h3>
+          <p>A little sparkle, a little laughter: sixty Christmas phrases. Play solo, or host friends and family on their phones.</p>
+          <span class="go">Play bingo →</span>
+        </a>
+        <a class="card" href="https://theselfdrivingmind.com/book-funnel/tokyo-passport-race-fixed-final.html" target="_blank" rel="noopener">
+          <span class="tag">Story puzzle · Chapter One</span>
+          <h3>Tokyo Passport Race</h3>
+          <p>Sixty minutes, one lost passport. Relive the Chapter One crisis through four puzzles, then find the variable that kept me calm.</p>
+          <span class="go">Play the race →</span>
+        </a>
+        <a class="card" href="https://theselfdrivingmind.com/highway3d/" target="_blank" rel="noopener">
+          <span class="tag">3D driving game</span>
+          <h3>Highway to Dhyāna</h3>
+          <p>Steer through a road of thoughts into the toll gate with the right answer. Three chapters, three bosses, and split-screen for two.</p>
+          <span class="go">Take the wheel →</span>
+        </a>
+      </div>
+      <p class="allgames">More: <a href="https://theselfdrivingmind.com/Monkey_Mind_Game.html" target="_blank" rel="noopener">Monkey Mind</a> · <a href="https://theselfdrivingmind.com/quantum-encounter/" target="_blank" rel="noopener">The Quantum Encounter</a> · <a href="https://theselfdrivingmind.com/games.html">all free games</a></p>
+    </div>
+  </section>
+
+  <section class="preorder" aria-labelledby="pre-h">
+    <div class="wrap">
+      <div>
+        <h2 id="pre-h">Pre-order at Barnes &amp; Noble</h2>
+        <p>The paperback arrives March 9, 2027. If it reaches 300 pre-orders at Barnes &amp; Noble, B&amp;N will stock it in its physical stores. Every B&amp;N order moves it closer to a shelf near you.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn gold" href="https://www.barnesandnoble.com/w/the-self-driving-mind-sundar-rajan/1151506645" target="_blank" rel="noopener">Pre-order at Barnes &amp; Noble →</a>
+        <p class="alt">Amazon is fine too if that's easier: <a href="https://www.amazon.com/s?k=9798895741986" target="_blank" rel="noopener">pre-order on Amazon</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="https://theselfdrivingmind.com/">THE SELF-DRIVING <b>MIND</b></a>
+    <nav aria-label="Footer">
+      <a href="https://theselfdrivingmind.com/book/">Book</a>
+      <a href="https://theselfdrivingmind.com/story.html">The Story</a>
+      <a href="https://theselfdrivingmind.com/games.html">Free games</a>
+      <a href="https://selfdrivingmind.substack.com/">The Current</a>
+    </nav>
+    <span>© 2026 Sundar Rajan</span>
+  </div>
+</footer>
+
+<script>
+  const form = document.getElementById('sub');
+  const email = document.getElementById('email');
+  const err = document.getElementById('err');
+  const panel = document.getElementById('panel');
+  form.querySelector('[name=first_referrer]').value = document.referrer || '';
+  form.addEventListener('submit', (e) => {
+    const v = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      e.preventDefault();
+      err.textContent = 'Please enter a valid email address.';
+      email.focus();
+      return;
+    }
+    err.textContent = '';
+    // Let the post go to Substack in its new tab, then reveal the gift here.
+    setTimeout(() => {
+      panel.classList.add('done');
+      try { localStorage.setItem('sdm-stay', '1'); } catch (_) {}
+    }, 50);
+  });
+  // A returning subscriber goes straight to the gift.
+  try { if (localStorage.getItem('sdm-stay') === '1') panel.classList.add('done'); } catch (_) {}
+</script>
+</body>
+</html>
